@@ -1,0 +1,43 @@
+/* Container para maghiwalay sila ng pwesto */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-family: sans-serif;
+}
+
+/* Logo Section */
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-section h1 {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Search Bar Styling */
+.search-section {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 20px; /* Para maging bilog ang edges */
+    overflow: hidden;    /* Para sumunod yung loob sa border-radius */
+}
+
+.search-section input {
+    border: none;
+    padding: 8px 15px;
+    width: 300px;
+    outline: none; /*ito yung para walang blue line pag cliniclick */
+}
+
+.search-section button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+}
